@@ -11,19 +11,19 @@
   "theme_color": "#0B1410",
   "icons": [
     {
-      "src": "icon-figura-192.png",
+      "src": "icon-hucha-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-figura-512.png",
+      "src": "icon-hucha-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-mono-512.png?v=6",
+      "src": "icon-mono-512.png?v=7",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "monochrome"
